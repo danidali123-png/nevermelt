@@ -1,0 +1,148 @@
+// Keeps the whole game on the device after the first visit, so that it opens without a connection.
+// `scripts/web.ts` fills in the two constants with each build.
+const CACHE = 'nevermelt:01556f154dde';
+const FILES = [
+  "./",
+  "assets/aurora-CO5WqxTq.webp",
+  "assets/avalanche-BCpj_bbj.webp",
+  "assets/barlow-semi-condensed-latin-500-normal-G0uxJNrM.woff2",
+  "assets/barlow-semi-condensed-latin-600-normal-BkLiAYu4.woff2",
+  "assets/barlow-semi-condensed-latin-700-normal-BpqDG8I9.woff2",
+  "assets/bash-BLVjoB7x.webp",
+  "assets/belay-BwBPlyX0.webp",
+  "assets/blood-CX91ypCJ.webp",
+  "assets/bolt-CnmVh1Kd.webp",
+  "assets/boss--i4y4DH0.mp3",
+  "assets/breath-NnWzm6Ed.webp",
+  "assets/breather-DPQ4UOTI.webp",
+  "assets/bruna-68ffEcPg.webp",
+  "assets/bruna-BKhb6eyM.webp",
+  "assets/bruna-close-BCI2r0RU.webp",
+  "assets/bulwark-CUvEA5wz.webp",
+  "assets/camp-BtsuWJ2E.webp",
+  "assets/chain-ce2sKBaq.webp",
+  "assets/charge-BS283Ga_.webp",
+  "assets/climb-Bqg6fTCk.mp3",
+  "assets/combat-ChNGeE6Z.mp3",
+  "assets/cornice-DLzi_tNe.webp",
+  "assets/counter-m8Qn_JDf.webp",
+  "assets/covering-hIkLj9gN.webp",
+  "assets/crack-CqdjAqcx.webp",
+  "assets/crossfire-ixDNcQwb.webp",
+  "assets/crow-CA4oWGyO.webp",
+  "assets/dazzle-XzBXmfXc.webp",
+  "assets/digIn-BZ5Sxn79.webp",
+  "assets/dist-WqJyy259.js",
+  "assets/dusk-20LkT_Ts.webp",
+  "assets/echo-BZypFSZB.webp",
+  "assets/echo-CupOVCHE.webp",
+  "assets/edge-DaUHJClB.webp",
+  "assets/embers-Wt5lMNar.webp",
+  "assets/fallBack-BeBK_dNc.webp",
+  "assets/feint-B5TZxwWl.webp",
+  "assets/finisher-LJRjRhgh.webp",
+  "assets/firstAid-BugACplu.webp",
+  "assets/flare-WgxbfB2j.webp",
+  "assets/flash-CWp1ferk.webp",
+  "assets/fog-C_ffSEFP.webp",
+  "assets/fox-CEWuC4gb.webp",
+  "assets/frenzy-DvTzaEOI.webp",
+  "assets/giant-VdMDCPKm.webp",
+  "assets/goat-DT8_FsSE.webp",
+  "assets/guard-DBSQ597Y.webp",
+  "assets/hail-8qpZISZm.webp",
+  "assets/haul-DNnUwL3a.webp",
+  "assets/hedgehog-CSwq2yRb.webp",
+  "assets/hunt-Ce3_uLDg.webp",
+  "assets/icicle-CirOn9JR.webp",
+  "assets/index-BDjV3kZI.css",
+  "assets/index-Lxv97VvO.js",
+  "assets/jelly-BEUG19K0.webp",
+  "assets/kaia-BOzpCF3S.webp",
+  "assets/kaia-CRtD7rLK.webp",
+  "assets/kaia-close-G2r0hK-R.webp",
+  "assets/knot-BN0Mb5Do.webp",
+  "assets/lantern-DF4cgK0F.webp",
+  "assets/league-gothic-latin-400-normal-BQfHUhlb.woff2",
+  "assets/leap-oNcfjkDG.webp",
+  "assets/lichen-DX_3VtL8.webp",
+  "assets/longShot-C-F-RRH_.webp",
+  "assets/map-eGcoG0Cn.webp",
+  "assets/mark-D9O56lXr.webp",
+  "assets/maw-oFpQrBHM.webp",
+  "assets/mirror-zhkIpUyj.webp",
+  "assets/moth-DCeOMLmU.webp",
+  "assets/nevermelt-Py7WYirB.webp",
+  "assets/night-DHVVezmA.webp",
+  "assets/noa-BB--Fvsh.webp",
+  "assets/noa-Ce2-XLxn.webp",
+  "assets/noa-close-B-3lOMDZ.webp",
+  "assets/openSeason-CZ5fJeAt.webp",
+  "assets/pierce-7bY_1Y23.webp",
+  "assets/pin-CRqdmeAU.webp",
+  "assets/pincer-D41i_9Nw.webp",
+  "assets/quick-C1hdRNRi.webp",
+  "assets/ray-CzUPreSz.webp",
+  "assets/reload-BEAvwI-O.webp",
+  "assets/retaliate-Co2esThw.webp",
+  "assets/rhythm-U_0tTSRn.webp",
+  "assets/searing-Cz2aWHv7.webp",
+  "assets/sentinel-cvbjCeey.webp",
+  "assets/shelter-853fbnRr.webp",
+  "assets/sira-BGak0UyS.webp",
+  "assets/sira-CFTRpJGf.webp",
+  "assets/sira-close-B_q_MUdU.webp",
+  "assets/slash-BkgqQIJI.webp",
+  "assets/snare-l1IAL1C7.webp",
+  "assets/solo-86wX6wE1.webp",
+  "assets/spark-BmrVT_y-.webp",
+  "assets/spikes-C2zF5MF8.webp",
+  "assets/splice-CO4-qyIo.webp",
+  "assets/stillness-CN_kXtdX.webp",
+  "assets/stoke-C9SqIetX.webp",
+  "assets/stomp--7NstMIF.webp",
+  "assets/straggler-WJmoPViO.webp",
+  "assets/string-DrctV6vR.webp",
+  "assets/sweep-dGpo66Vn.webp",
+  "assets/taunt-BpezItml.webp",
+  "assets/terrain-Cu2Kny6P.webp",
+  "assets/toll-DekcbgxT.webp",
+  "assets/twin-Cen3dRn7.webp",
+  "assets/void-CMMvlrNY.webp",
+  "assets/watch-CiS_9htO.webp",
+  "assets/weakSpot-C0fH6ikJ.webp",
+  "assets/weaver-D9gERCoo.webp",
+  "assets/web-C9HovmxB.js",
+  "assets/web-ZULr09me.js",
+  "assets/weight-D6ZuQVnE.webp",
+  "assets/worm-DYPo_FNj.webp",
+  "icons/icon-180.png",
+  "icons/icon-192.png",
+  "icons/icon-32.png",
+  "icons/icon-512.png",
+  "icons/maskable-512.png",
+  "manifest.webmanifest"
+];
+
+self.addEventListener('install', (event) => {
+  // Files in assets/ have their content in their name; the others must be asked for again.
+  const requests = FILES.map((file) => new Request(file, file.startsWith('assets/') ? {} : { cache: 'reload' }));
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(requests)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (event) => {
+  const mine = CACHE.slice(0, CACHE.indexOf(':') + 1);
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith(mine) && key !== CACHE).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim()),
+  );
+});
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin) return;
+  // The page itself comes from the network when there is one, to notice new versions.
+  if (request.mode === 'navigate') event.respondWith(fetch(request).catch(async () => (await caches.match('./')) ?? Response.error()));
+  else event.respondWith(caches.match(request).then((saved) => saved ?? fetch(request)));
+});
