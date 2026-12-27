@@ -1,6 +1,6 @@
 // Keeps the whole game on the device after the first visit, so that it opens without a connection.
 // `scripts/web.ts` fills in the two constants with each build.
-const CACHE = 'nevermelt:cac89433bb48';
+const CACHE = 'nevermelt:6e0f563f064e';
 const FILES = [
   "./",
   "assets/accelerando-DTJfk983.webp",
@@ -92,7 +92,7 @@ const FILES = [
   "assets/hunt-Ce3_uLDg.webp",
   "assets/icicle-CirOn9JR.webp",
   "assets/index-BDjV3kZI.css",
-  "assets/index-Bi0GbsnC.js",
+  "assets/index-DGNZEHkT.js",
   "assets/instinct-BC4gPYNG.webp",
   "assets/interlude-DFE_E8PO.webp",
   "assets/jelly-BEUG19K0.webp",
@@ -198,6 +198,7 @@ const FILES = [
   "assets/timesUp-BTqEC9iz.webp",
   "assets/toad-BVteIYFD.webp",
   "assets/toll-DekcbgxT.webp",
+  "assets/tortoise-Cs4sIKaH.webp",
   "assets/toss-eFzmnuvx.webp",
   "assets/tuneUp-CCPiacAV.webp",
   "assets/turnBack-DyuZDgxe.webp",
