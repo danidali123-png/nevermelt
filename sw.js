@@ -1,6 +1,6 @@
 // Keeps the whole game on the device after the first visit, so that it opens without a connection.
 // `scripts/web.ts` fills in the two constants with each build.
-const CACHE = 'nevermelt:aecb4e3949d5';
+const CACHE = 'nevermelt:59d37355e2b9';
 const FILES = [
   "./",
   "assets/accelerando-DTJfk983.webp",
@@ -36,6 +36,7 @@ const FILES = [
   "assets/catchBlade-DdWBtFJC.webp",
   "assets/chain-ce2sKBaq.webp",
   "assets/charge-BS283Ga_.webp",
+  "assets/choir-hp6jbOP5.webp",
   "assets/climb-Bqg6fTCk.mp3",
   "assets/clockwork-BaULeMqE.webp",
   "assets/combat-ChNGeE6Z.mp3",
@@ -43,6 +44,7 @@ const FILES = [
   "assets/countIn-BUmf28pP.webp",
   "assets/counter-m8Qn_JDf.webp",
   "assets/covering-hIkLj9gN.webp",
+  "assets/crab-DQ3P04Tu.webp",
   "assets/crack-CqdjAqcx.webp",
   "assets/crescendo-Bm0Vl9jr.webp",
   "assets/crossfire-ixDNcQwb.webp",
@@ -90,7 +92,7 @@ const FILES = [
   "assets/hunt-Ce3_uLDg.webp",
   "assets/icicle-CirOn9JR.webp",
   "assets/index-BDjV3kZI.css",
-  "assets/index-CSWmk8mj.js",
+  "assets/index-DM32TABW.js",
   "assets/instinct-BC4gPYNG.webp",
   "assets/interlude-DFE_E8PO.webp",
   "assets/jelly-BEUG19K0.webp",
@@ -181,6 +183,7 @@ const FILES = [
   "assets/stormWall-lfLudpYl.webp",
   "assets/straggler-WJmoPViO.webp",
   "assets/string-DrctV6vR.webp",
+  "assets/sun-C8dxtexi.webp",
   "assets/sweep-dGpo66Vn.webp",
   "assets/swordAndShield-BegH-Zd8.webp",
   "assets/swordDance-D8ezUrJq.webp",
@@ -193,6 +196,7 @@ const FILES = [
   "assets/terrain-Cu2Kny6P.webp",
   "assets/thunderclap-DPCUgSf1.webp",
   "assets/timesUp-BTqEC9iz.webp",
+  "assets/toad-BVteIYFD.webp",
   "assets/toll-DekcbgxT.webp",
   "assets/toss-eFzmnuvx.webp",
   "assets/tuneUp-CCPiacAV.webp",
